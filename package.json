@@ -3,6 +3,10 @@
   "version": "1.0.0",
   "description": "Provides an injectable Stripe client to nestjs modules",
   "repository": "https://github.com/dhaspden/nestjs-stripe",
+  "homepage": "https://github.com/dhaspden/nestjs-stripe#readme",
+  "bugs": {
+    "url": "https://github.com/dhaspden/nestjs-stripe/issues"
+  },
   "author": {
     "name": "Dylan Aspden",
     "url": "http://github.com/dhaspden"
